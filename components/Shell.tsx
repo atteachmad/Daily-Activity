@@ -53,7 +53,7 @@ export function Shell() {
         <div className="min-w-0 flex-1">
           <header className="flex flex-wrap items-center gap-3 px-4 pb-3 pt-5 sm:px-8">
             <button className="rounded-xl p-2 hover:bg-white/70 md:hidden" aria-label="Buka menu" onClick={() => setDrawer(d => !d)}>{drawer ? <X size={20} /> : <Menu size={20} />}</button>
-            <p className="text-lg text-slate-500">Daily <b className="font-bold text-slate-900">Activity</b></p>
+            <p className="text-lg text-slate-500">Nadi <b className="font-bold text-slate-900">Flux</b></p>
             <span className={cx('pill', canEdit ? 'pill-green' : 'pill-amber')}>{canEdit ? 'Editor' :   <><Eye size={12} />{isAdmin ? 'Admin (monitoring)' : 'Monitoring (hanya lihat)'}</>}</span>
             {canEdit && <GreetingTicker />}
             <div className="ml-auto flex items-center gap-2">
